@@ -24,7 +24,11 @@ const tests = await getCollection('tests');
 						return (
 							<article class="flex">
 								<a href={`/test/${slug}`} class='mb-2 xl:mb-0 transition hover:scale-110'>
-									<img src={`/${img}`} alt={title} class="w-full rounded-lg"/>
+									<img
+										transition:name={`img-${slug}`} 
+										src={`/${img}`} 
+										alt={title} 
+										class="w-full rounded-lg"/>
 								</a>
 								
 								<div class="flex flex-col justify-center">
@@ -34,7 +38,7 @@ const tests = await getCollection('tests');
 								</div>
 
 								<p class="mb-4 text-gray-300 max-w-sm">{description}</p>
-								<span class="text-xs">Visitado en meow</span>
+								<span class="text-xs">Visitado en meow ⌛</span>
 							</article>
 						)
 					})
