@@ -1,1 +1,16 @@
 @import "tailwindcss";
+@plugin '@tailwindcss/typography';
+
+html {
+	font-family: system-ui, sans-serif;
+	background: #13151a;
+	color: #fff;
+}
+
+body {
+	@apply grid place-content-center;
+}
+
+body > div {
+	@apply container;
+}
