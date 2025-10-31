@@ -4,6 +4,8 @@ import { getCollection } from "astro:content";
 
 
 const tests = await getCollection('tests');
+
+export const prerender = true
 ---
 
 <Layout title="ASTRO TEST">
